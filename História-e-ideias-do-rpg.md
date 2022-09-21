@@ -1,2 +1,4 @@
 História- Uma indústria de tratamento de água liberou um parasita que acreditavam que ajudaria e seria mais barato para tratar essas águas acabou se transformando e evoluindo dentro das águas da represa, e quando foi autorizado para consumo, as pessoas começaram a utilizar da água infectada e a consumir da mesma, com isso, o parasita acabou se transportando, alojando-se e tomando posse cérebro das pessoas e animais transformando-as em um tipo de "zumbi", pois os infectados ficavam agressivos e completamente fora de si chegando até mesmo a ter sede por carne humana e estraçalhando todo o ser vivo que se movesse ou fizesse barulho perto deles, com isso, três últimos sobreviventes dessa sociedade tentam encontrar o local onde a represa criou esses parasitas com a esperança de encontrarem respostas e criarem uma cura para contes o parasita antes que ele vire um problema mundial
 
+
+
